@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_555776_teams_i_0.admin" name="x_555776_teams_i_0.admin">baa5110e2ffac7900b132e9a6fa4e3b4</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:27:06</sys_created_on>
+        <sys_id>f6a5110e2ffac7900b132e9a6fa4e3b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>baa5110e2ffac7900b132e9a6fa4e3b4</sys_name>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name>sys_embedded_help_role_f6a5110e2ffac7900b132e9a6fa4e3b9</sys_update_name>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 17:27:06</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=10783000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>incident_created__teams_notification</internal_name>
+        <label_cache>[{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Incident Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"incident","column_name":"sys_id","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["incident_sys_id"]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Incident Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["number"]}},{"name":"Created_1.current.short_description","label":"Trigger - Record Created➛Incident Record➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"incident","column_name":"short_description","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["short_description"]}},{"name":"Created_1.current.priority","label":"Trigger - Record Created➛Incident Record➛Priority","reference":"","reference_display":"Priority","type":"choice","base_type":"choice","parent_table_name":"incident","column_name":"priority","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"reference":false,"image":"","rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"1 - Critical"}},"sequence":1.0,"label":"1 - Critical","used":false,"selected":false,"reference":false,"image":"","rawLabel":"1 - Critical","missing":false,"value":"1"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"2 - High"}},"sequence":2.0,"label":"2 - High","used":false,"selected":false,"reference":false,"image":"","rawLabel":"2 - High","missing":false,"value":"2"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"3 - Moderate"}},"sequence":3.0,"label":"3 - Moderate","used":false,"selected":false,"reference":false,"image":"","rawLabel":"3 - Moderate","missing":false,"value":"3"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"4 - Low"}},"sequence":4.0,"label":"4 - Low","used":false,"selected":false,"reference":false,"image":"","rawLabel":"4 - Low","missing":false,"value":"4"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"5 - Planning"}},"sequence":5.0,"label":"5 - Planning","used":false,"selected":false,"reference":false,"image":"","rawLabel":"5 - Planning","missing":false,"value":"5"}],"usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["priority1"]}},{"name":"Created_1.current.state","label":"Trigger - Record Created➛Incident Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"incident","column_name":"state","choices":[{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"New"}},"sequence":1.0,"label":"New","used":false,"selected":false,"reference":false,"image":"","rawLabel":"New","missing":false,"value":"1"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"In Progress"}},"sequence":2.0,"label":"In Progress","used":false,"selected":false,"reference":false,"image":"","rawLabel":"In Progress","missing":false,"value":"2"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"On Hold"}},"sequence":3.0,"label":"On Hold","used":false,"selected":false,"reference":false,"image":"","rawLabel":"On Hold","missing":false,"value":"3"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"Resolved"}},"sequence":6.0,"label":"Resolved","used":false,"selected":false,"reference":false,"image":"","rawLabel":"Resolved","missing":false,"value":"6"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"Closed"}},"sequence":7.0,"label":"Closed","used":false,"selected":false,"reference":false,"image":"","rawLabel":"Closed","missing":false,"value":"7"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"Canceled"}},"sequence":8.0,"label":"Canceled","used":false,"selected":false,"reference":false,"image":"","rawLabel":"Canceled","missing":false,"value":"8"}],"usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["state"]}},{"name":"Created_1.current.assignment_group","label":"Trigger - Record Created➛Incident Record➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"incident","column_name":"assignment_group","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["assignment_group"]}},{"name":"Created_1.current.caller_id.name","label":"Trigger - Record Created➛Incident Record➛Caller➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["caller"]}},{"name":"Created_1.current.opened_at","label":"Trigger - Record Created➛Incident Record➛Opened","reference":"","reference_display":"Opened","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"incident","column_name":"opened_at","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["opened_at"]}}]</label_cache>
+        <master_snapshot>399865c62fbec7900b132e9a6fa4e3dc</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Incident Created - Teams Notification</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>84b3060e2fb20b900b132e9a6fa4e3d2</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:48:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0a8a11c62f3ec7900b132e9a6fa4e3f3</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Incident Created - Teams Notification</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name>sys_hub_flow_0a8a11c62f3ec7900b132e9a6fa4e3f3</sys_update_name>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:12</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>7cb3460e2fb20b900b132e9a6fa4e3f0</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_variable_value action="delete_multiple" query="document_key=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="incident">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 20:48:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>84b3060e2fb20b900b132e9a6fa4e3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:10</sys_updated_on>
+        <table>incident</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>0a8a11c62f3ec7900b132e9a6fa4e3f3</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 20:48:10</sys_created_on>
+        <sys_id>80b3060e2fb20b900b132e9a6fa4e3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:10</sys_updated_on>
+        <trigger display_value="">84b3060e2fb20b900b132e9a6fa4e3d2</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=0a8a11c62f3ec7900b132e9a6fa4e3f3^sys_idNOT IN80b3060e2fb20b900b132e9a6fa4e3d3"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=0a8a11c62f3ec7900b132e9a6fa4e3f3^sys_idNOT IN1e8ad1c62f3ec7900b132e9a6fa4e3d5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>0a8a11c62f3ec7900b132e9a6fa4e3f3</id>
+        <name>Incident Created - Teams Notification</name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:48:22</sys_created_on>
+        <sys_id>1e8ad1c62f3ec7900b132e9a6fa4e3d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 17:48:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1e8ad1c62f3ec7900b132e9a6fa4e3d5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=0a8a11c62f3ec7900b132e9a6fa4e3f3^sys_idNOT IN48ba9dc62f3ec7900b132e9a6fa4e3ef,cbaa15c62f3ec7900b132e9a6fa4e35a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Incident Created - Teams Notification">0a8a11c62f3ec7900b132e9a6fa4e3f3</model>
+        <model_id>0a8a11c62f3ec7900b132e9a6fa4e3f3</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_0a8a11c62f3ec7900b132e9a6fa4e3f3</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:49:02</sys_created_on>
+        <sys_id>48ba9dc62f3ec7900b132e9a6fa4e3ef</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 18:49:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=48ba9dc62f3ec7900b132e9a6fa4e3ef"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Incident Created - Teams Notification">0a8a11c62f3ec7900b132e9a6fa4e3f3</model>
+        <model_id>0a8a11c62f3ec7900b132e9a6fa4e3f3</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_0a8a11c62f3ec7900b132e9a6fa4e3f3</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:48:58</sys_created_on>
+        <sys_id>cbaa15c62f3ec7900b132e9a6fa4e35a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 18:49:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cbaa15c62f3ec7900b132e9a6fa4e35a"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=0a8a11c62f3ec7900b132e9a6fa4e3f3^sys_idNOT INb5ba910a2f3ec7900b132e9a6fa4e399"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Incident Created - Teams Notification">0a8a11c62f3ec7900b132e9a6fa4e3f3</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:49:09</sys_created_on>
+        <sys_id>b5ba910a2f3ec7900b132e9a6fa4e399</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 19:49:59</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediRGygeU0reZtqOtNDvVArP7UHUjJ7bBWmMziZMOM+p/3+t8QMgHhRJm6ROKndjnHp977jUPP02OfMLNK3OKfE7MnsmEIqFAfLpaEhhWetgTaKHnFkhgpGS4Mq9UGJOeSUO5mJLFkiMFL1PEIxiUISaheWX3zATxmExW0R2GleD7dJl8TTOfhmcmAoaJUDCEWQSLrf7KZ+42M8GccRwSYV49PPbMJQphLaX3+VmZYnqzgAZo5BArcG3XcSzLuezb/oXr2w52EbEsWLAaeAWcaoh/Exn5rojABK+DrlETEoTvBV+t35gDsxkNC/Q9Yj9g9UtLv0cJYA9INrd+9HIqsuFgLllA7peKSZGNZDizScnjhfiS4dckEopirgoSYSSOYD2y1JA1iBwRnczl07jY8BMTaXT5JJcB4usnpFTI/FiRSBNOGQfqvYybSMZhin58e30/vvH+/jC9/v127I1vJ9Px3fX09sZ8TuPyvsV6xQxhjsXLwnlen/wnRrg+QBEvfEDTM6MgZEv1IVAsKST23NvI9loKzFJWatINiqloW7pF9Lu0a1mt6g1KOxYK/uf2z7p4s8HDdHtxgRAmqEW3Pi3pthx5AzTVQEI5ul0Kzkf2kXDfsv4nEecO9FoNPyGhIk9JD2HslViClIeFdYgSE36z2Q/G2WwGsmdiGavoRVFnsT2/qOAwFvCBtz6Puo5T2tb8fWYRoHmALJyQb3FG+nuwJFpQleOnn/MNxrEwpDCCOASOlAHHbBSbGSlILQ16t0CznGhYmJNAlbRBv0blpz9YFDExKwXThiV9oQ6Gr8qICss9BsNjlyleP5KkEk8l1Q/Oc9um1CfUsYY6y23L9altDa0Boti1rMAp5XkdTCtKVRHMSfL9sGyPUqnyPU6/SnEO3irnyl5STrbzoCBBSyQ3letuoNkdQXM0tIo5uge541qW2fDNtjp3hdZxZ4BwguALXMS4T+Xfwx8pl0/gu8d7I5UhmYUyFrhqSnoLg8Hv1huncUUfBf/uRrF5w/gtP9R35+aQm0MpZI3EqgNvdKntj0ifWGCJLrihPxiN/AA5lA4vhsSxK964gdGI7U144gvHnjTpps0fG4WcNOn/AGc8AmDNJQ8GeLw/5sJsdMds7m344NOcCA+ghh7XTlezwxmH63Ix122217ZONvl9bMbTy1EwsIfDYAg3Hsh42ic+svvOAI2GF+7loJLxNSi7YKoGZn7JPShaRSmQFjf4mk2d18X+lLKNiFK6HB1dw9PPUbZfqXzqEzJSf5Ghodk17jYvGhMCxTC9GJ+qpks1r1VzQPIRxreQ6M7wixTvG9Cd8CIm4KawD3EtyM6t96goKtk+hKNvZ6R/ORhRt9mP6KjJjzZg2mGefS+ypxSSVlE1NSX7JmbSmN+tXcQrcqsik3J7saP/6YoUu3NSnNOR4h7dcxW52HolfQ3YN1Tv0iaks6InBfEkbbRtRo38r0mCDX9lqDkBbjl02bCzoWGcsK5k3XOt6sGwkTc/Jyto+kyqpNxIAyaM8JfQcpqqVtFNt3drgodoMHBbOu1R9W7dBOgFvGdf4w6WSNKkuJ2F7rB1q2s2lrpSQm0rYs8i1mnUzZXsuKgba9lLUR9fpXb9M9CA4kzrz+N/AzrV3ckfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=0a8a11c62f3ec7900b132e9a6fa4e3f3^sys_idNOT INfe08a1862fbec7900b132e9a6fa4e313"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Notify external webhook">a96729062fbec7900b132e9a6fa4e308</action_type>
+        <action_type_parent display_value="Notify external webhook">2dbfddc22f7ec7900b132e9a6fa4e373</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a96729062fbec7900b132e9a6fa4e308</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Incident Created - Teams Notification">0a8a11c62f3ec7900b132e9a6fa4e3f3</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:47:24</sys_created_on>
+        <sys_id>fe08a1862fbec7900b132e9a6fa4e313</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:04</sys_updated_on>
+        <ui_id>e148e47f-9faa-49d5-8925-7e085534abf2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bRhD9lQWfWlekeb/YD4URN6iBNi7qNi9xIMzeJBYUyZBLx67hf+8sL5KtWBLhqIAe9EKAw5nZObNzzpL89Gik3DgzvCCM3MQOXUkFixLbpo7nigRCCb7wfNuYGDksBHqmOUu5yNW0fqinGDsx7iBr9JPHx3eVACX41LFYU1XoZHVOT0/oxtO6zODh4zhvNk8zjkbj7NPniVFChasrURlnj2uP1EMpphlQkWHSG1Wl+QzDx4IaAq96VARLIFeX2+DqBfFBPSxVVFzX5UwMca9EzgUuLSGrxcRYQM5BFdXD0oKQ+XWerQzzNFeYzdDO93X6L6aObdvWnlIgSCa6p8vbad/HzszmRcrEdanSIu8sCmjWx7Aiaxb5hw6I3gEhocnUsANoaWrMJ0pdtS6jr0nezIuvfw4Lvk/zFmD/MCsYZMs7UNgG2ihR651p0r/WmtNZflvfHpGJhW7qAsoSLdOyKu7SdhUsemHNMryxZFZ8xerqdJZbwDRCC7sJ1nu0X7bmj1ClGu7vmAaD9XJ/5+mXRlzp7ReO44MLYDLq+6ZPg8iktnRNBCY9Gook9ALjqW3t9EujQXVN6tsx7TqKDjWr0lJdYAl3okf+NOmJE4fbZiyC1STlzYK2RW7jS+c0li/PvPfBlxFYhsAPA5h1cBvY4R7ZcWDs8KWXSBu4ycGTyA7qmIkfSlPGYAsZJiBl/N3sCGDbRMXOaoDqeVEpjafNpvdrx8Gy7j/6jHk1cB/0GQF2GaiLIC/RbmnEBlJ5R1IdGKmcMI6YgwcNUBmZfsCZmdAgNmPOqU1tHAff/25ScbFtzli4mqWySosqVQ/ODjINfmM59MJ/H9QZAWkI/KNf+3WUG5jiH5lyYExxZRgL6UvTgdAz/SgKTZq4eGtHggchC6mI3sAUVTVisGnQq9nAm22uxunJbX5ycsGYqGuiUZxetLCIhkWaGjtB1FwQyaetpaD/CKYsctMmIIumVqQSqqlyAqQlm0V0xms9gaR7PyJpTQopa6EIfSA/OSTNyS9VVVTkVxzGTC9xI7pmtsXcQZrpFpKinaGa9ONFmhILKyssVcfcGtatQUAi64bydLi4h0WZiTOspiLtsYIbw8htY9seHxwt3PXZTFSbz8dznatHtsyijae3eW/elGvovjUT6vKZrPzw47nx9LQUtMTdyn7x7HBUqES73gy0z+i3gaXzPmRsBJBVYIdkDdgG/QqO+nVg+iUpflp6kWMyGeHHpc2pGdMoNikAtyMQqGPOHvSrm4ujdv0P2rVTvdre75AusfWdXz77/IdaD1U7mLOqaModKrbuPlbQXo3bh7aNQDoEXixrIAPUzU3YoHjhUfEOTPF4zJ2AodiJIARUvCQxwaGeSQM7cJ0k4olH96B434zILvHTCtEyaZc6rGc+XypAF/5zL33fMJ6ctandqLu+EADAL5dwIy3sZ384cJ+znf//Oqdpyi0dNZb0r0Ttg/IjsA2B7wZw62A30Ds60vvA6J0ksfRtZDYkXmT6oQzMOKCO6TnMjyh4LEje8j9wnd79YOyN1MvR3wubI9g28U6wGvACcSMHQe0g9NJvLJdfBuyDxiNADYHX7eKkRfUK0A1kjo9kPjAyhwlzWATchIgF+j8k0hpiZkbcdRPHd2MO8Ob/kJ//A68v2Io1HgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fe08a1862fbec7900b132e9a6fa4e313"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0a8a11c62f3ec7900b132e9a6fa4e3f3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:49:01</sys_created_on>
+        <sys_id>b3aa9dc62f3ec7900b132e9a6fa4e3ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 17:49:01</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0a8a11c62f3ec7900b132e9a6fa4e3f3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:49:02</sys_created_on>
+        <sys_id>c8ba110a2f3ec7900b132e9a6fa4e32d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 17:49:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>incident_created__teams_notification</internal_name>
+        <label_cache>[{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Incident Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"incident","column_name":"sys_id","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["incident_sys_id"]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Incident Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["number"]}},{"name":"Created_1.current.short_description","label":"Trigger - Record Created➛Incident Record➛Short description","reference":"","reference_display":"Short description","type":"string","base_type":"string","parent_table_name":"incident","column_name":"short_description","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["short_description"]}},{"name":"Created_1.current.priority","label":"Trigger - Record Created➛Incident Record➛Priority","reference":"","reference_display":"Priority","type":"choice","base_type":"choice","parent_table_name":"incident","column_name":"priority","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"reference":false,"image":"","rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"1 - Critical"}},"sequence":1.0,"label":"1 - Critical","used":false,"selected":false,"reference":false,"image":"","rawLabel":"1 - Critical","missing":false,"value":"1"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"2 - High"}},"sequence":2.0,"label":"2 - High","used":false,"selected":false,"reference":false,"image":"","rawLabel":"2 - High","missing":false,"value":"2"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"3 - Moderate"}},"sequence":3.0,"label":"3 - Moderate","used":false,"selected":false,"reference":false,"image":"","rawLabel":"3 - Moderate","missing":false,"value":"3"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"4 - Low"}},"sequence":4.0,"label":"4 - Low","used":false,"selected":false,"reference":false,"image":"","rawLabel":"4 - Low","missing":false,"value":"4"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"5 - Planning"}},"sequence":5.0,"label":"5 - Planning","used":false,"selected":false,"reference":false,"image":"","rawLabel":"5 - Planning","missing":false,"value":"5"}],"usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["priority1"]}},{"name":"Created_1.current.state","label":"Trigger - Record Created➛Incident Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"incident","column_name":"state","choices":[{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"New"}},"sequence":1.0,"label":"New","used":false,"selected":false,"reference":false,"image":"","rawLabel":"New","missing":false,"value":"1"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"In Progress"}},"sequence":2.0,"label":"In Progress","used":false,"selected":false,"reference":false,"image":"","rawLabel":"In Progress","missing":false,"value":"2"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"On Hold"}},"sequence":3.0,"label":"On Hold","used":false,"selected":false,"reference":false,"image":"","rawLabel":"On Hold","missing":false,"value":"3"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"Resolved"}},"sequence":6.0,"label":"Resolved","used":false,"selected":false,"reference":false,"image":"","rawLabel":"Resolved","missing":false,"value":"6"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"Closed"}},"sequence":7.0,"label":"Closed","used":false,"selected":false,"reference":false,"image":"","rawLabel":"Closed","missing":false,"value":"7"},{"parameters":{"name":"incident","dependent_values":[""],"dependent_values_map":{"":"Canceled"}},"sequence":8.0,"label":"Canceled","used":false,"selected":false,"reference":false,"image":"","rawLabel":"Canceled","missing":false,"value":"8"}],"usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["state"]}},{"name":"Created_1.current.assignment_group","label":"Trigger - Record Created➛Incident Record➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"incident","column_name":"assignment_group","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["assignment_group"]}},{"name":"Created_1.current.caller_id.name","label":"Trigger - Record Created➛Incident Record➛Caller➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["caller"]}},{"name":"Created_1.current.opened_at","label":"Trigger - Record Created➛Incident Record➛Opened","reference":"","reference_display":"Opened","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"incident","column_name":"opened_at","usedInstances":{"e148e47f-9faa-49d5-8925-7e085534abf2":["opened_at"]}}]</label_cache>
+        <master>true</master>
+        <name>Incident Created - Teams Notification</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Incident Created - Teams Notification">0a8a11c62f3ec7900b132e9a6fa4e3f3</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>399865c62fbec7900b132e9a6fa4e3dc</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:08</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_variable_value action="delete_multiple" query="document_key=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=399865c62fbec7900b132e9a6fa4e3dc^sys_idNOT INf59865c62fbec7900b132e9a6fa4e3de"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>399865c62fbec7900b132e9a6fa4e3dc</id>
+        <name>Incident Created - Teams Notification</name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:47</sys_created_on>
+        <sys_id>f59865c62fbec7900b132e9a6fa4e3de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 18:49:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f59865c62fbec7900b132e9a6fa4e3de"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=399865c62fbec7900b132e9a6fa4e3dc^sys_idNOT IN719865c62fbec7900b132e9a6fa4e3e0,c69865c62fbec7900b132e9a6fa4e3fd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Incident Created - Teams Notification">399865c62fbec7900b132e9a6fa4e3dc</model>
+        <model_id>399865c62fbec7900b132e9a6fa4e3dc</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_399865c62fbec7900b132e9a6fa4e3dc</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:47</sys_created_on>
+        <sys_id>719865c62fbec7900b132e9a6fa4e3e0</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=719865c62fbec7900b132e9a6fa4e3e0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Incident Created - Teams Notification">399865c62fbec7900b132e9a6fa4e3dc</model>
+        <model_id>399865c62fbec7900b132e9a6fa4e3dc</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_399865c62fbec7900b132e9a6fa4e3dc</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:47</sys_created_on>
+        <sys_id>c69865c62fbec7900b132e9a6fa4e3fd</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c69865c62fbec7900b132e9a6fa4e3fd"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=399865c62fbec7900b132e9a6fa4e3dc^sys_idNOT IN5a98a5c62fbec7900b132e9a6fa4e31f"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Incident Created - Teams Notification">399865c62fbec7900b132e9a6fa4e3dc</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:48</sys_created_on>
+        <sys_id>5a98a5c62fbec7900b132e9a6fa4e31f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 19:50:08</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediRGygeU0reZtqOtNDvVArP7UHUjJ7bBWmMziZMOM+p/3+t8QMgHhRJm6ROKndjnHp977jUPP02OfMLNK3OKfE7MnsmEIqFAfLpaEhhWetgTaKHnFkhgpGS4Mq9UGJOeSUO5mJLFkiMFL1PEIxiUISaheWX3zATxmExW0R2GleD7dJl8TTOfhmcmAoaJUDCEWQSLrf7KZ+42M8GccRwSYV49PPbMJQphLaX3+VmZYnqzgAZo5BArcG3XcSzLuezb/oXr2w52EbEsWLAaeAWcaoh/Exn5rojABK+DrlETEoTvBV+t35gDsxkNC/Q9Yj9g9UtLv0cJYA9INrd+9HIqsuFgLllA7peKSZGNZDizScnjhfiS4dckEopirgoSYSSOYD2y1JA1iBwRnczl07jY8BMTaXT5JJcB4usnpFTI/FiRSBNOGQfqvYybSMZhin58e30/vvH+/jC9/v127I1vJ9Px3fX09sZ8TuPyvsV6xQxhjsXLwnlen/wnRrg+QBEvfEDTM6MgZEv1IVAsKST23NvI9loKzFJWatINiqloW7pF9Lu0a1mt6g1KOxYK/uf2z7p4s8HDdHtxgRAmqEW3Pi3pthx5AzTVQEI5ul0Kzkf2kXDfsv4nEecO9FoNPyGhIk9JD2HslViClIeFdYgSE36z2Q/G2WwGsmdiGavoRVFnsT2/qOAwFvCBtz6Puo5T2tb8fWYRoHmALJyQb3FG+nuwJFpQleOnn/MNxrEwpDCCOASOlAHHbBSbGSlILQ16t0CznGhYmJNAlbRBv0blpz9YFDExKwXThiV9oQ6Gr8qICss9BsNjlyleP5KkEk8l1Q/Oc9um1CfUsYY6y23L9altDa0Boti1rMAp5XkdTCtKVRHMSfL9sGyPUqnyPU6/SnEO3irnyl5STrbzoCBBSyQ3letuoNkdQXM0tIo5uge541qW2fDNtjp3hdZxZ4BwguALXMS4T+Xfwx8pl0/gu8d7I5UhmYUyFrhqSnoLg8Hv1huncUUfBf/uRrF5w/gtP9R35+aQm0MpZI3EqgNvdKntj0ifWGCJLrihPxiN/AA5lA4vhsSxK964gdGI7U144gvHnjTpps0fG4WcNOn/AGc8AmDNJQ8GeLw/5sJsdMds7m344NOcCA+ghh7XTlezwxmH63Ix122217ZONvl9bMbTy1EwsIfDYAg3Hsh42ic+svvOAI2GF+7loJLxNSi7YKoGZn7JPShaRSmQFjf4mk2d18X+lLKNiFK6HB1dw9PPUbZfqXzqEzJSf5Ghodk17jYvGhMCxTC9GJ+qpks1r1VzQPIRxreQ6M7wixTvG9Cd8CIm4KawD3EtyM6t96goKtk+hKNvZ6R/ORhRt9mP6KjJjzZg2mGefS+ypxSSVlE1NSX7JmbSmN+tXcQrcqsik3J7saP/6YoUu3NSnNOR4h7dcxW52HolfQ3YN1Tv0iaks6InBfEkbbRtRo38r0mCDX9lqDkBbjl02bCzoWGcsK5k3XOt6sGwkTc/Jyto+kyqpNxIAyaM8JfQcpqqVtFNt3drgodoMHBbOu1R9W7dBOgFvGdf4w6WSNKkuJ2F7rB1q2s2lrpSQm0rYs8i1mnUzZXsuKgba9lLUR9fpXb9M9CA4kzrz+N/AzrV3ckfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=399865c62fbec7900b132e9a6fa4e3dc^sys_idNOT IN0698a5c62fbec7900b132e9a6fa4e31d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Notify external webhook">a96729062fbec7900b132e9a6fa4e308</action_type>
+        <action_type_parent display_value="Notify external webhook">2dbfddc22f7ec7900b132e9a6fa4e373</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a96729062fbec7900b132e9a6fa4e308</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Incident Created - Teams Notification">399865c62fbec7900b132e9a6fa4e3dc</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:48</sys_created_on>
+        <sys_id>0698a5c62fbec7900b132e9a6fa4e31d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:08</sys_updated_on>
+        <ui_id>e148e47f-9faa-49d5-8925-7e085534abf2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bRhD9lQWfWldkeL/YD4VhN2iAJi7qNi9xIMzeZBYUyZBLx67hf+8sL5Kt2BIJ2C+CXgRwOLN7zuycQ4pf7o2UG8eGF4SRm9ihK6lgUWLb1PFckUAowReebxszI4elwMw0ZykXuZrXd/Uca2fGDWSNvnN/f1YJUILPHYs1VYVJVpf08IBpPK3LDO4+j8tm12nGMWgcf/k6M0qocHclKuP4fuPWWPgZUJFh6oceP8HNyIfzbcTUXalv1KpK80V//Ue/zOUQLCquYTkzQ9wqkXOBeCRktZgZS8g5qKK6W0WQMb/Is3XgOs0Vrmbo5Ns6/Q/3i23b1plSIEcmurury3nfxi4sz0EBQmmYaqo+lV0XKRN11x0uJDSZOnsc6xIuSpUWeVeigGZDdZE1y/xT1xJjtcBwahhpagQhSk1VY++JyMvr4vtfA8r3ad52pb+ZFQyy1RUo7B1tlMZzbzTp3xtt7iI/NFpkYqmPZwlliZF5WRU3absLgl5aiwwvLJkV3xFdnS5yC5hmaOERgPUe4+dt+DNUqab7EZfBYr3dP3n6rREf9CAJx/HBBTAZ9X3Tp0FkUlu6JhKTHg1FEnqB8TAzcEbOMqjrdaPwhObfGk2za1vfoHnXY13CqrRUpwjqRvS9eJj18ovDbfMbwXpK82ZJW9jbVNcljVXdo+xpqhuBelDdpwH2Jo0pGnMPGtsHjfnSS6QN3OTgSdQYdczED6UpY7CFDBOQMn4DjQWwbVpjZz2c9XVRKc2wXU2f4I6H3Gb+6Ofds4XTRDiC1iDCS70decprC+Up0vQO0twHaTphHDEHH3pAZWT6AWdmQoPYjDmnNrVxsHz/DaTJxbYZZuF6TssqLapU3Tk7JDnkjVXik/xpAhwBfhDgn/0uz/OZojf/oLd90Jsrw1hIX5oOhJ7pR1Fo0sTFSzsSPAhZSEX0KnrDMxNDTLdhPXd4sS3VeHd0lR8dnTI8z5poXu9OW6JEEyVNjb0h6loQyedtpKD/CqYsctkuQJZNrUglcF5yAqSVrEX0ihd6kEn3HkjSmhRS1kIRekd+cUiak9+qqqjI7zjTmd7iUnTtbcHcQJrpppKinaqa9FNKmhKBlRVC1TVXhnVlEJCo3QGeLhe3sCwzcYxoKtI++PCoGLlqbNvjQ6KFc7BYiOrlZ/WJXqtntlpFB99d5X34pbWG7lsLoc4fmdNPP58YDw8rW0zcrc4iHj2+FfrZrrcUnTP6zWSVPM0MR0BevY30mDcoTHHB4OCC++CCkuJfbi9yTCYj/NNtc2rGNIpNCsDtCAS6ofMmLtjN3MEB38ABd3pg2/sdBii2/reRjz6L4FTgmLWjuqiKptzhhZvpY23x2bppDjmC0+CQp6vdyEDqZbpTfDM8+OY++CaPuRMwtEwRhIC+mSQmONQzaWAHrpNEPPHom/jmD+O3y0K1z7R63OUxmyufrHykK/+1N9AffIMct0u7Uff7xEYA/6GFL0rOfvTlB08+2/l1tUuap9zSVWOt45mqacYxgsVgHGcDjU1aU0wiOpjEPphEksTSt9EfIPEi0w9lYMYBdUzPYX5EwWNB8jpfWzdNoh+6V7OGlYBexRMi2KYmJ1iLp0DeqGRQO2xhlTfWEZ4WTDODEfAHM7hotyEt/mcoTbGE+GAJ+2AJYcIcFgE3IWKB/sqL5gAxMyPuuonjuzEHeMWvvF//B8xU7FNlIAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0698a5c62fbec7900b132e9a6fa4e31d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_399865c62fbec7900b132e9a6fa4e3dc</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:47</sys_created_on>
+        <sys_id>429865c62fbec7900b132e9a6fa4e3f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 18:49:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_399865c62fbec7900b132e9a6fa4e3dc</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:47</sys_created_on>
+        <sys_id>8a98a5c62fbec7900b132e9a6fa4e304</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 18:49:47</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_399865c62fbec7900b132e9a6fa4e3dc"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>0a8a11c62f3ec7900b132e9a6fa4e3f3</sys_id>
+        <latest_snapshot>399865c62fbec7900b132e9a6fa4e3dc</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-05-25-2026_06-12-2026_1106.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=0a8a11c62f3ec7900b132e9a6fa4e3f3^sys_idNOT INda98a5c62fbec7900b132e9a6fa4e336"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"da98a5c62fbec7900b132e9a6fa4e336","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>0a8a11c62f3ec7900b132e9a6fa4e3f3</plan_id>
+        <snapshot>399865c62fbec7900b132e9a6fa4e3dc</snapshot>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 18:49:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>da98a5c62fbec7900b132e9a6fa4e336</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 20:48:10</sys_updated_on>
+        <trigger display_value="">84b3060e2fb20b900b132e9a6fa4e3d2</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=0a8a11c62f3ec7900b132e9a6fa4e3f3"/>
+</record_update>

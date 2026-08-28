@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_555776_teams_i_0.webhook_url</name>
+        <read_roles/>
+        <suffix>webhook_url</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>ileana.cifala</sys_created_by>
+        <sys_created_on>2026-08-20 17:35:39</sys_created_on>
+        <sys_id>bb575dce2ffac7900b132e9a6fa4e317</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_555776_teams_i_0.webhook_url</sys_name>
+        <sys_package display_value="Teams Incident Notifier POC" source="x_555776_teams_i_0">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Teams Incident Notifier POC">f1a59dca2ffac7900b132e9a6fa4e3e6</sys_scope>
+        <sys_update_name>sys_properties_bb575dce2ffac7900b132e9a6fa4e317</sys_update_name>
+        <sys_updated_by>ileana.cifala</sys_updated_by>
+        <sys_updated_on>2026-08-20 19:28:14</sys_updated_on>
+        <type>string</type>
+        <value>https://default6f2ccd6b85a84ffb92c668e28e829d.7e.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/27/workflows/d26a51461a70421aaccb2b2b2b6b4087/triggers/manual/paths/invoke?api-version=1&amp;sp=%2Ftriggers%2Fmanual%2Frun&amp;sv=1.0&amp;sig=N4inGz2QNJOe_ExN0z1TWRxxoxoXR2WloYYa4Yj25gE</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=bb575dce2ffac7900b132e9a6fa4e317"/>
+</record_update>

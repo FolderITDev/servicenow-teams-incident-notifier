@@ -272,7 +272,7 @@ The core integration is genuinely small — a trigger, a script, a webhook. What
 
 The key architectural insight is that this pattern keeps ServiceNow in charge of the logic and lets Teams handle only presentation. Start with the minimal footprint — a scoped app, one flow, one property — and you have a reusable notification pattern you can point at any table, not just Incident.
 
-For more context on this project, check the full case study on the Folder IT blog: [From Ticket to Teams: Real-Time Incident Notifications with ServiceNow](https://folderit.net/blog/servicenow-teams-incident-notifications). Folder IT is a nearshore software development company that builds AI-ready engineering teams for US companies.
+For more context on this project, check the full case study on the Folder IT blog: [ServiceNow Teams Incident Notifications: A Real Build](https://folderit.net/servicenow-teams-incident-notifications-a-real-build/).
 
 ---
 

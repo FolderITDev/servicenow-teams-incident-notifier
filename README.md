@@ -336,4 +336,19 @@ Through [folderit.net](https://folderit.net).
 
 **Nearshore IT Staff Augmentation | Top LATAM Developers | Folder IT** — scale your engineering team and hire developers from Argentina. Same timezone, lower cost, 25+ years with US companies. [Talk to our team](https://folderit.net).
 
-[![LinkedIn](https://www.folderit.net/docs/rss_linkedin.webp)](https://www.linkedin.com/company/folderit) [![Instagram](https://www.folderit.net/docs/rss_ig.webp)](https://www.instagram.com/folderit.social/) [![X](https://www.folderit.net/docs/rss_x.webp)](https://x.com/folderit) [![YouTube](https://www.folderit.net/docs/rss_yt.webp)](https://www.youtube.com/@folderit) [![TikTok](https://www.folderit.net/docs/rss_tiktok.webp)](https://www.tiktok.com/@folder_it) [![Facebook](https://www.folderit.net/docs/rss_facebook.webp)](https://www.facebook.com/folderit.social)
+<br />
+<br />
+<p align="center">
+  <a href="https://www.linkedin.com/company/folderit"><img src="https://www.folderit.net/docs/rrss_icono_linkedin.webp" alt="LinkedIn" height="40" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/folderit.social/"><img src="https://www.folderit.net/docs/rrss_icono_ig.webp" alt="Instagram" height="40" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/folderit"><img src="https://www.folderit.net/docs/rrss_icono_x.webp" alt="X" height="40" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@folderit"><img src="https://www.folderit.net/docs/rrss_icono_yt.webp" alt="YouTube" height="40" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@folder_it"><img src="https://www.folderit.net/docs/rrss_icono_tiktok.webp" alt="TikTok" height="40" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/folderit.social"><img src="https://www.folderit.net/docs/rrss_icono_facebook.webp" alt="Facebook" height="40" /></a>
+</p>
+
